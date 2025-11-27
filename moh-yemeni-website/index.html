@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="htmlTag">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yemen Medical Lifeline – Al-Shifa Emergency Response</title>
+  <!-- Favicon -->
+  <link rel="icon" href="https://res.cloudinary.com/dc0tra4pk/image/upload/v1764175781/Screenshot_20251126_174850_Samsung_Internet_ycyxcy.jpg" type="image/png">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      transition: opacity 0.3s;
+    }
+    .icon { width: 1em; height: 1em; stroke: currentColor; stroke-width: 2; fill: none; }
+    [lang="ar"] { font-family: 'Tahoma', 'Segoe UI', sans-serif; }
+    .hidden { display: none !important; }
+    .hero-image {
+      background-image: url('https://images.unsplash.com/photo-1576671418898-8b464c1e04d2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .operation-image {
+      background-size: cover;
+      background-position: center;
+      height: 200px;
+    }
+    /* Fix contact image overflow */
+    #contact img {
+      max-width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 0.5rem;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-50 to-white">
+
+  <!-- Language Toggle -->
+  <div class="fixed top-4 right-4 z-50">
+    <button onclick="switchLanguage('en')" class="bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">EN</button>
+    <button onclick="switchLanguage('ar')" class="bg-red-600 text-white px-3 py-1 rounded-lg text-sm mr-2">العربية</button>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center py-4">
+        <div class="flex items-center space-x-3" id="logoContainer">
+          <div class="bg-red-600 p-2 rounded-lg">
+            <i data-lucide="heart" class="icon text-white"></i>
+          </div>
+          <div>
+            <h1 class="text-2xl font-bold text-gray-900" data-en="Yemen Medical Lifeline – Al-Shifa Emergency Response" data-ar="خط يمن الطبي – استجابة الشفاء الطارئة">Yemen Medical Lifeline – Al-Shifa Emergency Response</h1>
+            <p class="text-sm text-gray-600" data-en="Republic of Yemen" data-ar="الجمهورية اليمنية">Republic of Yemen</p>
+          </div>
+        </div>
+        <nav class="hidden md:flex space-x-6" id="navLinks">
+          <a href="#mission" class="text-gray-700 hover:text-red-600 font-medium" data-en="Mission" data-ar="المهمة">Mission</a>
+          <a href="#physicians" class="text-gray-700 hover:text-red-600 font-medium" data-en="Our Physicians" data-ar="أطباؤنا">Our Physicians</a>
+          <a href="#operations" class="text-gray-700 hover:text-red-600 font-medium" data-en="Humanitarian Operations" data-ar="العمليات الإنسانية">Humanitarian Operations</a>
+          <a href="#donate" class="text-gray-700 hover:text-red-600 font-medium" data-en="Donate" data-ar="تبرع">Donate</a>
+          <a href="#contact" class="text-gray-700 hover:text-red-600 font-medium" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative hero-image text-white">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-4xl md:text-5xl font-bold mb-6 leading-tight" data-en="Delivering Hope Through Healthcare" data-ar="نقدم الأمل من خلال الرعاية الصحية">Delivering Hope Through Healthcare</h2>
+          <p class="text-xl mb-8 opacity-90" data-en="Providing essential medical care to the people of Yemen under the most challenging circumstances..." data-ar="نقدم رعاية طبية أساسية لشعب اليمن في أصعب الظروف...">Providing essential medical care to the people of Yemen under the most challenging circumstances...</p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#donate" class="bg-white text-red-700 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors" data-en="Support Our Mission" data-ar="ادعمنا">Support Our Mission</a>
+            <a href="#operations" class="border-2 border-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-red-700 transition-colors" data-en="Learn More" data-ar="اعرف المزيد">Learn More</a>
+          </div>
+        </div>
+        <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-8">
+          <div class="space-y-4">
+            <div class="flex items-center space-x-3">
+              <i data-lucide="shield" class="icon"></i>
+              <span data-en="Operating in active conflict zones" data-ar="العمل في مناطق النزاع النشطة">Operating in active conflict zones</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <i data-lucide="users" class="icon"></i>
+              <span data-en="1,200+ dedicated healthcare professionals" data-ar="أكثر من 1200 متخصص رعاية صحية">1,200+ dedicated healthcare professionals</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <i data-lucide="activity" class="icon"></i>
+              <span data-en="24/7 emergency medical response" data-ar="استجابة طبية طارئة على مدار الساعة">24/7 emergency medical response</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <i data-lucide="globe" class="icon"></i>
+              <span data-en="International humanitarian partnerships" data-ar="شراكات إنسانية دولية">International humanitarian partnerships</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission Statement -->
+  <section id="mission" class="py-20 bg-white relative overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="https://res.cloudinary.com/dc0tra4pk/image/upload/v1763506190/RS62161_IMG_4308-lpr_solmr6_baimix.webp" 
+           alt="Hajja hospital in Yemen" 
+           class="w-full h-full object-cover object-center">
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6" data-en="Our Humanitarian Mission" data-ar="مهمتنا الإنسانية">Our Humanitarian Mission</h2>
+        <div class="w-24 h-1 bg-red-600 mx-auto mb-8"></div>
+      </div>
+      <div class="max-w-4xl mx-auto">
+        <div class="bg-gradient-to-r from-blue-50 to-red-50 rounded-2xl p-8 md:p-12 shadow-lg">
+          <p class="text-lg md:text-xl text-gray-700 leading-relaxed" data-en="Yemen Medical Lifeline – Al-Shifa Emergency Response is unwavering in its commitment to deliver essential, life-saving medical care to all citizens, regardless of circumstance..." data-ar="خط يمن الطبي – استجابة الشفاء الطارئة ملتزم التزامًا راسخًا بتقديم رعاية طبية أساسية وإنقاذية لجميع المواطنين دون استثناء...">Yemen Medical Lifeline – Al-Shifa Emergency Response is unwavering in its commitment to deliver essential, life-saving medical care to all citizens, regardless of circumstance...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Physicians Directory -->
+  <section id="physicians" class="py-20 bg-gray-50 relative overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="https://i.ibb.co/9kdcyFJc/maia-ragnar.jpg" 
+           alt="Dr. Maia Ragnar" 
+           class="w-full h-full object-cover object-center opacity-80">
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-16 text-white">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6" data-en="Global Medical Professionals" data-ar="أطباء عالميون">Global Medical Professionals</h2>
+        <p class="text-xl text-gray-200 max-w-3xl mx-auto" data-en="Meet our dedicated international network..." data-ar="تعرف على شبكة الخبراء الطبيين الدوليين...">Meet our dedicated international network...</p>
+        <div class="w-24 h-1 bg-red-600 mx-auto mt-8"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Dr. Maia Ragnar first -->
+        <div class="bg-white/90 backdrop-blur-sm rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6 text-center border border-white/30 col-span-1 md:col-span-2 lg:col-span-3">
+          <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Dr. Maia Ragnar</h3>
+          <div class="flex items-center justify-center space-x-2 mb-3 text-gray-700">
+            <i data-lucide="globe" class="icon"></i>
+            <span>Norway</span>
+          </div>
+          <p class="text-gray-700 mb-2"><span class="font-semibold" data-en="Specialty:" data-ar="التخصص:">Specialty:</span> Orthopedic Surgeon</p>
+          <p class="text-gray-700 mb-2"><span class="font-semibold" data-en="Experience:" data-ar="الخبرة:">Experience:</span> 15+ years</p>
+          <p class="text-gray-600 text-sm italic" data-en='"Trauma care and orthopedic reconstruction in conflict zones"' data-ar='"الرعاية الطارئة وإعادة التأهيل العظمي في مناطق النزاع"'>"Trauma care and orthopedic reconstruction in conflict zones"</p>
+        </div>
+        <!-- Dr. Ahmed Al-Sabri -->
+        <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6">
+          <div class="flex items-start space-x-4">
+            <div class="bg-red-100 p-3 rounded-full">
+              <i data-lucide="users" class="icon text-red-600"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Dr. Ahmed Al-Sabri</h3>
+              <div class="flex items-center space-x-2 mb-3">
+                <i data-lucide="globe" class="icon text-gray-500"></i>
+                <span class="text-gray-600">Yemen</span>
+              </div>
+              <p class="text-gray-700 mb-2"><span class="font-semibold">Specialty:</span> Pediatrics</p>
+              <p class="text-gray-700 mb-2"><span class="font-semibold">Experience:</span> 12 years</p>
+              <p class="text-gray-600 text-sm italic">"Child health in underserved regions"</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Dr. Sarah Johnson -->
+        <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6">
+          <div class="flex items-start space-x-4">
+            <div class="bg-red-100 p-3 rounded-full">
+              <i data-lucide="users" class="icon text-red-600"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Dr. Sarah Johnson</h3>
+              <div class="flex items-center space-x-2 mb-3">
+                <i data-lucide="globe" class="icon text-gray-500"></i>
+                <span class="text-gray-600">United Kingdom</span>
+              </div>
+              <p class="text-gray-700 mb-2"><span class="font-semibold">Specialty:</span> Obstetrics & Gynecology</p>
+              <p class="text-gray-700 mb-2"><span class="font-semibold">Experience:</span> 18 years</p>
+              <p class="text-gray-600 text-sm italic">"Maternal health programs"</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Dr. Mohammed Hassan -->
+        <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6">
+          <div class="flex items-start space-x-4">
+            <div class="bg-red-100 p-3 rounded-full">
+              <i data-lucide="users" class="icon text-red-600"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Dr. Mohammed Hassan</h3>
+              <div class="flex items-center space-x-2 mb-3">
+                <i data-lucide="globe" class="icon text-gray-500"></i>
+                <span class="text-gray-600">Yemen</span>
+              </div>
+              <p class="text-gray-700 mb-2"><span class="font-semibold">Specialty:</span> Internal Medicine</p>
+              <p class="text-gray-700 mb-2"><span class="font-semibold">Experience:</span> 20 years</p>
+              <p class="text-gray-600 text-sm italic">"Disease prevention and control"</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Dr. Elena Petrova -->
+        <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6">
+          <div class="flex items-start space-x-4">
+            <div class="bg-red-100 p-3 rounded-full">
+              <i data-lucide="users" class="icon text-red-600"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Dr. Elena Petrova</h3>
+              <div class="flex items-center space-x-2 mb-3">
+                <i data-lucide="globe" class="icon text-gray-500"></i>
+                <span class="text-gray-600">Russia</span>
+              </div>
+              <p class="text-gray-700 mb-2"><span class="font-semibold">Specialty:</span> Infectious Diseases</p>
+              <p class="text-gray-700 mb-2"><span class="font-semibold">Experience:</span> 14 years</p>
+              <p class="text-gray-600 text-sm italic">"Epidemiology and outbreak response"</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Dr. Fatima Al-Zubaidi -->
+        <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6">
+          <div class="flex items-start space-x-4">
+            <div class="bg-red-100 p-3 rounded-full">
+              <i data-lucide="users" class="icon text-red-600"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Dr. Fatima Al-Zubaidi</h3>
+              <div class="flex items-center space-x-2 mb-3">
+                <i data-lucide="globe" class="icon text-gray-500"></i>
+                <span class="text-gray-600">Yemen</span>
+              </div>
+              <p class="text-gray-700 mb-2"><span class="font-semibold">Specialty:</span> Public Health</p>
+              <p class="text-gray-700 mb-2"><span class="font-semibold">Experience:</span> 16 years</p>
+              <p class="text-gray-600 text-sm italic">"Health system strengthening"</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Humanitarian Operations -->
+  <section id="operations" class="py-20 bg-white relative overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="https://res.cloudinary.com/dc0tra4pk/image/upload/v1763489526/images-4_gh1djs.jpg" 
+           alt="Yemeni medical team" 
+           class="w-full h-full object-cover object-center">
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6" data-en="Humanitarian Operations" data-ar="العمليات الإنسانية">Humanitarian Operations</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto" data-en="Critical programs delivering life-saving care across war-affected regions of Yemen" data-ar="برامج حرجة تقدم رعاية تنقذ الأرواح عبر مناطق اليمن المتأثرة بالحرب">Critical programs delivering life-saving care across war-affected regions of Yemen</p>
+        <div class="w-24 h-1 bg-red-600 mx-auto mt-8"></div>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Emergency Trauma Response -->
+        <div class="bg-gradient-to-br from-blue-50 to-red-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+          <div class="operation-image" style="background-image: url('https://res.cloudinary.com/dc0tra4pk/image/upload/v1763489527/OT-Hajja-hospital_yfe6cg.jpg');"></div>
+          <div class="flex items-start space-x-4">
+            <div class="bg-red-600 p-3 rounded-xl">
+              <i data-lucide="activity" class="icon text-white"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-gray-900 mb-4" data-en="Emergency Trauma Response" data-ar="استجابة الطوارئ والصدمات">Emergency Trauma Response</h3>
+              <p class="text-gray-700 mb-4" data-en="Rapid deployment of medical teams to conflict zones providing life-saving trauma care within the critical first hour." data-ar="نشر فرق طبية سريعة إلى مناطق النزاع لتقديم رعاية صدمات منقذة للحياة خلال الساعة الحرجة الأولى.">Rapid deployment of medical teams to conflict zones providing life-saving trauma care within the critical first hour.</p>
+              <div class="bg-white rounded-lg p-3">
+                <p class="text-red-600 font-semibold flex items-center">
+                  <i data-lucide="star" class="icon mr-2"></i>
+                  <span data-en="5,000+ lives saved annually" data-ar="أكثر من 5000 حياة تنقذ سنويًا">5,000+ lives saved annually</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Maternal & Child Health -->
+        <div class="bg-gradient-to-br from-blue-50 to-red-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+          <div class="operation-image" style="background-image: url('https://res.cloudinary.com/dc0tra4pk/image/upload/v1763489525/images-6_uhejwj.jpg');"></div>
+          <div class="flex items-start space-x-4">
+            <div class="bg-red-600 p-3 rounded-xl">
+              <i data-lucide="heart" class="icon text-white"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-gray-900 mb-4" data-en="Maternal & Child Health" data-ar="صحة الأم والطفل">Maternal & Child Health</h3>
+              <p class="text-gray-700 mb-4" data-en="Comprehensive care for mothers and children including prenatal services, safe deliveries, and pediatric care." data-ar="رعاية شاملة للأمهات والأطفال تشمل خدمات ما قبل الولادة والولادات الآمنة والرعاية الطبية للأطفال.">Comprehensive care for mothers and children including prenatal services, safe deliveries, and pediatric care.</p>
+              <div class="bg-white rounded-lg p-3">
+                <p class="text-red-600 font-semibold flex items-center">
+                  <i data-lucide="star" class="icon mr-2"></i>
+                  <span data-en="12,000+ mothers and children served yearly" data-ar="أكثر من 12000 أم وطفل يحصلون على الرعاية سنويًا">12,000+ mothers and children served yearly</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Disease Prevention -->
+        <div class="bg-gradient-to-br from-blue-50 to-red-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+          <div class="operation-image" style="background-image: url('https://res.cloudinary.com/dc0tra4pk/image/upload/v1763489527/yemencovid19_pb4dh6.jpg');"></div>
+          <div class="flex items-start space-x-4">
+            <div class="bg-red-600 p-3 rounded-xl">
+              <i data-lucide="shield" class="icon text-white"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-gray-900 mb-4" data-en="Disease Prevention" data-ar="الوقاية من الأمراض">Disease Prevention</h3>
+              <p class="text-gray-700 mb-4" data-en="Vaccination campaigns, disease surveillance, and public health education to combat outbreaks." data-ar="حملات تطعيم، ومراقبة الأمراض، وتثقيف صحي عام لمكافحة تفشي الأوبئة.">Vaccination campaigns, disease surveillance, and public health education to combat outbreaks.</p>
+              <div class="bg-white rounded-lg p-3">
+                <p class="text-red-600 font-semibold flex items-center">
+                  <i data-lucide="star" class="icon mr-2"></i>
+                  <span data-en="85% reduction in preventable diseases" data-ar="انخفاض بنسبة 85% في الأمراض القابلة للمنع">85% reduction in preventable diseases</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Mobile Medical Clinics -->
+        <div class="bg-gradient-to-br from-blue-50 to-red-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+          <div class="operation-image" style="background-image: url('https://res.cloudinary.com/dc0tra4pk/image/upload/v1763489526/images-7_xtvakg.jpg');"></div>
+          <div class="flex items-start space-x-4">
+            <div class="bg-red-600 p-3 rounded-xl">
+              <i data-lucide="globe" class="icon text-white"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-gray-900 mb-4" data-en="Mobile Medical Clinics" data-ar="العيادات الطبية المتنقلة">Mobile Medical Clinics</h3>
+              <p class="text-gray-700 mb-4" data-en="Fully equipped mobile units reaching remote and war-affected communities with essential healthcare services." data-ar="وحدات متنقلة مجهزة بالكامل تصل إلى المجتمعات النائية والمتأثرة بالحرب لتوفير خدمات الرعاية الصحية الأساسية.">Fully equipped mobile units reaching remote and war-affected communities with essential healthcare services.</p>
+              <div class="bg-white rounded-lg p-3">
+                <p class="text-red-600 font-semibold flex items-center">
+                  <i data-lucide="star" class="icon mr-2"></i>
+                  <span data-en="200+ remote villages accessed monthly" data-ar="أكثر من 200 قرية نائية يتم الوصول إليها شهريًا">200+ remote villages accessed monthly</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donation Portal -->
+  <section id="donate" class="py-20 bg-gradient-to-br from-red-700 to-red-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6" 
+            data-en="Support Our Life-Saving Work" 
+            data-ar="ادعمنا في إنقاذ الأرواح">
+          Support Our Life-Saving Work
+        </h2>
+        
+        <div class="max-w-3xl mx-auto mb-8">
+          <div class="bg-yellow-500/20 border-2 border-yellow-400 rounded-xl p-6">
+            <p class="text-xl md:text-2xl font-bold text-yellow-300">
+              <span data-en="WE ACCEPT PAYMENTS FROM ANY CURRENCY IN THE WORLD" 
+                    data-ar="نقبل المدفوعات من أي عملة في العالم">
+                WE ACCEPT PAYMENTS FROM ANY CURRENCY IN THE WORLD
+              </span>
+            </p>
+          </div>
+        </div>
+
+        <p class="text-xl opacity-90 max-w-3xl mx-auto" 
+           data-en="Your donation provides essential medical supplies..." 
+           data-ar="تبرعك يوفر مستلزمات طبية أساسية...">
+          Your donation provides essential medical supplies, supports our dedicated healthcare staff, and delivers critical care to patients in need
+        </p>
+        <div class="w-24 h-1 bg-white mx-auto mt-8"></div>
+
+        <img src="https://res.cloudinary.com/dc0tra4pk/image/upload/v1763488931/Yemen-AdobeStock_209257156_Editorial_Use_Only-_Abduljabbar-Zeyad-Reuters-stock.adobe.com_kitbvm.jpg" 
+             alt="Yemen humanitarian aid"
+             class="rounded-xl shadow-lg mx-auto mt-8 max-w-3xl">
+      </div>
+      
+      <div class="max-w-4xl mx-auto bg-white/10 backdrop-blur-sm rounded-2xl p-8 shadow-lg">
+        <h3 class="text-2xl font-bold mb-6 text-center" 
+            data-en="Choose Your Currency & Amount" 
+            data-ar="اختر عملتك ومبلغ التبرع">
+          Choose Your Currency & Amount
+        </h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+          <!-- USD -->
+          <div class="bg-white/20 rounded-xl p-6">
+            <h4 class="text-xl font-bold mb-4 text-center">USD ($)</h4>
+            <div class="space-y-3">
+              <button onclick="redirectToEmail('USD', '25')" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg">25 USD</button>
+              <button onclick="redirectToEmail('USD', '50')" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg">50 USD</button>
+              <button onclick="redirectToEmail('USD', '100')" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg">100 USD</button>
+              <button onclick="redirectToEmail('USD', '250')" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg">250 USD</button>
+              <button onclick="redirectToEmail('USD', '500')" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg">500 USD</button>
+            </div>
+          </div>
+          
+          <!-- EUR -->
+          <div class="bg-white/20 rounded-xl p-6">
+            <h4 class="text-xl font-bold mb-4 text-center">EUR (€)</h4>
+            <div class="space-y-3">
+              <button onclick="redirectToEmail('EUR', '25')" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg">25 EUR</button>
+              <button onclick="redirectToEmail('EUR', '50')" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg">50 EUR</button>
+              <button onclick="redirectToEmail('EUR', '100')" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg">100 EUR</button>
+              <button onclick="redirectToEmail('EUR', '250')" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg">250 EUR</button>
+              <button onclick="redirectToEmail('EUR', '500')" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg">500 EUR</button>
+            </div>
+          </div>
+          
+          <!-- GBP -->
+          <div class="bg-white/20 rounded-xl p-6">
+            <h4 class="text-xl font-bold mb-4 text-center">GBP (£)</h4>
+            <div class="space-y-3">
+              <button onclick="redirectToEmail('GBP', '25')" class="w-full bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded-lg">25 GBP</button>
+              <button onclick="redirectToEmail('GBP', '50')" class="w-full bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded-lg">50 GBP</button>
+              <button onclick="redirectToEmail('GBP', '100')" class="w-full bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded-lg">100 GBP</button>
+              <button onclick="redirectToEmail('GBP', '250')" class="w-full bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded-lg">250 GBP</button>
+              <button onclick="redirectToEmail('GBP', '500')" class="w-full bg-red-600 hover:bg-red-700 text-white py-2 px-4 rounded-lg">500 GBP</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-center text-sm opacity-80 mb-6" 
+           data-en="Or choose a custom amount" 
+           data-ar="أو اختر مبلغًا مخصصًا">
+          Or choose a custom amount
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 items-center justify-center">
+          <select id="customCurrency" class="bg-white/20 border border-white/30 rounded-lg px-4 py-2 text-white">
+            <option value="USD">USD ($)</option>
+            <option value="EUR">EUR (€)</option>
+            <option value="GBP">GBP (£)</option>
+          </select>
+          <input
+            type="number"
+            id="customAmount"
+            placeholder="Enter amount"
+            class="flex-1 bg-white/20 border border-white/30 rounded-lg px-4 py-2 text-white placeholder-white/70 max-w-xs"
+            min="1"
+          />
+          <button
+            onclick="redirectToEmailCustom()"
+            class="bg-white text-red-700 font-bold py-2 px-6 rounded-lg hover:bg-gray-100 transition-colors"
+          >
+            <span data-en="Donate" data-ar="تبرع">Donate</span>
+          </button>
+        </div>
+        
+        <div class="mt-8 p-4 bg-red-500/20 border border-red-400 rounded-lg">
+          <p class="text-center font-semibold">
+            <i data-lucide="info" class="inline icon mr-1"></i>
+            <span data-en="All donations are processed via secure email. Click a button to open your email app with pre-filled details." 
+                  data-ar="يتم معالجة جميع التبرعات عبر البريد الإلكتروني الآمن. انقر على زر لفتح تطبيق بريدك مع التفاصيل المعبأة مسبقًا.">
+              All donations are processed via secure email. Click a button to open your email app with pre-filled details.
+            </span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6" data-en="Contact Us" data-ar="اتصل بنا">Contact Us</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto" data-en="Reach out to learn more about our work..." data-ar="تواصل معنا لمعرفة المزيد عن عملنا...">Reach out to learn more about our work...</p>
+        <div class="w-24 h-1 bg-red-600 mx-auto mt-8"></div>
+        <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80" 
+             alt="Medical team in action in Yemen" 
+             class="mx-auto mt-8 max-w-3xl">
+      </div>
+      
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <!-- Contact Info -->
+          <div class="bg-white rounded-2xl shadow-lg p-8">
+            <h3 class="text-2xl font-bold text-gray-900 mb-6" data-en="Get in Touch" data-ar="تواصل معنا">Get in Touch</h3>
+            <div class="space-y-6">
+              <div class="flex items-start space-x-4">
+                <i data-lucide="mail" class="icon text-red-600 mt-1"></i>
+                <div>
+                  <h4 class="font-semibold text-gray-900" data-en="Email" data-ar="البريد الإلكتروني">Email</h4>
+                  <p class="text-gray-600">support@mohyemeni.online</p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-4">
+                <i data-lucide="phone" class="icon text-red-600 mt-1"></i>
+                <div>
+                  <h4 class="font-semibold text-gray-900" data-en="Phone" data-ar="الهاتف">Phone</h4>
+                  <p class="text-gray-600">+967-705-559-967</p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-4">
+                <i data-lucide="map-pin" class="icon text-red-600 mt-1"></i>
+                <div>
+                  <h4 class="font-semibold text-gray-900" data-en="Mailing Address" data-ar="عنوان البريد">Mailing Address</h4>
+                  <p class="text-gray-600">
+                    Yemen Medical Lifeline – Al-Shifa Emergency Response<br>
+                    P.O. Box 288, Sana'a, Republic of Yemen
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="mt-8 p-4 bg-red-50 rounded-lg">
+              <p class="text-red-800 font-medium" data-en="For urgent humanitarian inquiries, please email us immediately" data-ar="للاستفسارات الإنسانية العاجلة، يُرجى مراسلتنا فورًا">
+                For urgent humanitarian inquiries, please email us immediately at support@mohyemeni.online
+              </p>
+            </div>
+          </div>
+          
+          <!-- Contact Form -->
+          <div class="bg-white rounded-2xl shadow-lg p-8">
+            <h3 class="text-2xl font-bold text-gray-900 mb-6" data-en="Send Us a Message" data-ar="أرسل لنا رسالة">Send Us a Message</h3>
+            <form id="contactForm" class="space-y-6">
+              <div>
+                <label for="fullName" class="block text-sm font-medium text-gray-700 mb-2" data-en="Full Name" data-ar="الاسم الكامل">Full Name</label>
+                <div class="relative">
+                  <i data-lucide="user" class="absolute left-3 top-3 icon text-gray-400"></i>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    required
+                    class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                    placeholder="Enter your full name"
+                  />
+                </div>
+              </div>
+              
+              <div>
+                <label for="subject" class="block text-sm font-medium text-gray-700 mb-2" data-en="Subject" data-ar="الموضوع">Subject</label>
+                <div class="relative">
+                  <i data-lucide="file-text" class="absolute left-3 top-3 icon text-gray-400"></i>
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    required
+                    class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                    placeholder="Enter subject"
+                  />
+                </div>
+              </div>
+              
+              <div>
+                <label for="message" class="block text-sm font-medium text-gray-700 mb-2" data-en="Message" data-ar="الرسالة">Message</label>
+                <div class="relative">
+                  <i data-lucide="message-square" class="absolute left-3 top-3 icon text-gray-400"></i>
+                  <textarea
+                    id="message"
+                    name="message"
+                    required
+                    rows="5"
+                    class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent resize-none"
+                    placeholder="Enter your message"
+                  ></textarea>
+                </div>
+              </div>
+              
+              <button
+                type="submit"
+                class="w-full bg-red-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-red-700 transition-colors flex items-center justify-center space-x-2"
+              >
+                <i data-lucide="send" class="icon"></i>
+                <span data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="md:col-span-2">
+          <div class="flex items-center space-x-3 mb-4">
+            <i data-lucide="heart" class="icon text-red-600"></i>
+            <span class="text-xl font-bold">Yemen Medical Lifeline – Al-Shifa Emergency Response</span>
+          </div>
+          <p class="text-gray-400 mb-4" data-en="Committed to delivering essential healthcare services..." data-ar="ملتزمون بتقديم خدمات الرعاية الصحية الأساسية...">Committed to delivering essential healthcare services...</p>
+          <p class="text-gray-400">
+            © 2025/2026 Yemen Medical Lifeline – Al-Shifa Emergency Response, Republic of Yemen. All rights reserved.
+          </p>
+        </div>
+        
+        <div>
+          <h4 class="font-bold mb-4" data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#mission" data-en="Our Mission" data-ar="مهمتنا">Our Mission</a></li>
+            <li><a href="#physicians" data-en="Medical Professionals" data-ar="الأطباء">Medical Professionals</a></li>
+            <li><a href="#operations" data-en="Humanitarian Operations" data-ar="العمليات الإنسانية">Humanitarian Operations</a></li>
+            <li><a href="#donate" data-en="Donate" data-ar="تبرع">Donate</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="font-bold mb-4" data-en="Contact" data-ar="اتصل بنا">Contact</h4>
+          <ul class="space-y-3 text-gray-400">
+            <li class="flex items-start">
+              <i data-lucide="mail" class="icon mr-2 mt-0.5 flex-shrink-0"></i>
+              <span>support@mohyemeni.online</span>
+            </li>
+            <li class="flex items-start">
+              <i data-lucide="phone" class="icon mr-2 mt-0.5 flex-shrink-0"></i>
+              <span>+967-705-559-967</span>
+            </li>
+            <li class="flex items-start">
+              <i data-lucide="map-pin" class="icon mr-2 mt-0.5 flex-shrink-0"></i>
+              <span>
+                P.O. Box 288,<br>
+                Sana'a, Yemen
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+        <p data-en="This website represents the humanitarian efforts..." data-ar="يمثل هذا الموقع الجهود الإنسانية...">
+          This website represents the humanitarian efforts of Yemen Medical Lifeline – Al-Shifa Emergency Response in Yemen. All operations comply with international humanitarian law and medical ethics.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    lucide.createIcons();
+
+    function switchLanguage(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById('htmlTag').dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-en]').forEach(el => {
+        el.textContent = lang === 'ar' ? el.getAttribute('data-ar') : el.getAttribute('data-en');
+      });
+      const logoContainer = document.getElementById('logoContainer');
+      if (lang === 'ar') {
+        logoContainer.classList.remove('space-x-3');
+        logoContainer.classList.add('space-x-reverse');
+      } else {
+        logoContainer.classList.add('space-x-3');
+        logoContainer.classList.remove('space-x-reverse');
+      }
+    }
+
+    function redirectToEmail(currency, amount) {
+      const subject = `Donation Request: ${currency} ${amount}`;
+      const body = `Dear Yemen Medical Lifeline – Al-Shifa Emergency Response,\n\nI wish to donate ${currency} ${amount} to support your life-saving work in Yemen.\n\nPlease send me the secure payment instructions for this amount.\n\nThank you for your humanitarian efforts.\n\nBest regards`;
+      window.location.href = `mailto:support@mohyemeni.online?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    function redirectToEmailCustom() {
+      const currency = document.getElementById('customCurrency').value;
+      const amount = document.getElementById('customAmount').value;
+      if (!amount || amount <= 0) {
+        alert('Please enter a valid amount.');
+        return;
+      }
+      redirectToEmail(currency, amount);
+    }
+
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const fullName = document.getElementById('fullName').value;
+      const subject = document.getElementById('subject').value;
+      const message = document.getElementById('message').value;
+      const email = 'support@mohyemeni.online';
+      const emailSubject = encodeURIComponent('Contact Form: ' + subject);
+      const emailBody = encodeURIComponent(
+        `Name: ${fullName}\n\nSubject: ${subject}\n\nMessage:\n${message}`
+      );
+      window.location.href = `mailto:${email}?subject=${emailSubject}&body=${emailBody}`;
+    });
+  </script>
+</body>
+</html>
